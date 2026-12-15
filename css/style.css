@@ -239,7 +239,7 @@ ul, ol { padding: 0; list-style: none; }
 
 /* Contact */
 .contact__lead { margin-top: 16px; color: var(--muted); max-width: 52ch; }
-.contact__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.contact__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .contact__card {
   display: flex; flex-direction: column; gap: 8px; text-decoration: none;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
@@ -247,7 +247,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 .contact__card:hover { border-color: var(--accent); transform: translateY(-3px); }
 .contact__value { font: 400 clamp(1.3rem, 2.6vw, 1.7rem)/1.2 var(--serif); overflow-wrap: anywhere; }
-@media (max-width: 640px) { .contact__grid { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .contact__grid { grid-template-columns: 1fr; } }
 
 /* Footer */
 .footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 0.88rem; color: var(--muted); }
@@ -258,3 +258,29 @@ ul, ol { padding: 0; list-style: none; }
 /* Reveal on scroll */
 .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
 .js .reveal.is-visible { opacity: 1; transform: none; }
+
+/* Apps */
+.apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.app {
+  display: flex; flex-direction: column; gap: 14px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 28px; transition: transform .25s, border-color .25s;
+}
+.app:hover { transform: translateY(-4px); border-color: var(--accent); }
+.app__top { display: flex; align-items: center; gap: 14px; }
+.app__icon {
+  width: 52px; height: 52px; border-radius: 14px; flex: none; object-fit: cover;
+  display: grid; place-items: center; background: var(--accent-soft); color: var(--accent);
+  font: 400 1.6rem/1 var(--serif);
+}
+.app h3 { font: 400 1.6rem/1.1 var(--serif); }
+.app__platform { font-size: 0.85rem; color: var(--muted); }
+.app p.app__desc { color: var(--muted); font-size: 0.95rem; }
+.app__links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 6px; }
+.app__links a {
+  font-size: 0.88rem; font-weight: 500; text-decoration: none;
+  padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line);
+}
+.app__links a:first-child { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.app__links a:hover { border-color: var(--accent); color: var(--accent); }
+.app__links a:first-child:hover { background: var(--accent); color: #fff; border-color: var(--accent); }

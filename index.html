@@ -26,6 +26,7 @@
           <li><a href="#about">About</a></li>
           <li><a href="#impact">Impact</a></li>
           <li><a href="#experience">Experience</a></li>
+          <li class="nav__apps" hidden><a href="#apps">Apps</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#contact" class="nav__cta">Contact</a></li>
@@ -70,7 +71,7 @@
     <section class="section" id="impact">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="label">01 / Impact</p>
+          <p class="label" data-n="impact">Impact</p>
           <h2>Numbers I've moved</h2>
         </header>
         <div class="stats">
@@ -106,7 +107,7 @@
     <section class="section section--alt" id="experience">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="label">02 / Experience</p>
+          <p class="label" data-n="experience">Experience</p>
           <h2>Where I've worked</h2>
         </header>
 
@@ -151,11 +152,22 @@
       </div>
     </section>
 
+    <!-- Apps: filled from js/apps.js, hidden while that list is empty -->
+    <section class="section section--alt" id="apps" hidden>
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="label" data-n="apps">Apps</p>
+          <h2>Apps I've published</h2>
+        </header>
+        <div class="apps" id="apps-list"></div>
+      </div>
+    </section>
+
     <!-- Skills -->
     <section class="section" id="skills">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="label">03 / Skills</p>
+          <p class="label" data-n="skills">Skills</p>
           <h2>What I work with</h2>
         </header>
         <div class="skills">
@@ -205,7 +217,7 @@
     <section class="section section--alt" id="education">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="label">04 / Education</p>
+          <p class="label" data-n="education">Education</p>
           <h2>Where I studied</h2>
         </header>
         <article class="edu reveal">
@@ -222,7 +234,7 @@
     <section class="section contact" id="contact">
       <div class="wrap">
         <header class="section__head reveal">
-          <p class="label">05 / Contact</p>
+          <p class="label" data-n="contact">Contact</p>
           <h2>Let's talk<span class="accent">.</span></h2>
           <p class="contact__lead">Open to conversations about Scala, functional programming and backend engineering.</p>
         </header>
@@ -230,10 +242,6 @@
           <a class="contact__card" href="mailto:sharmaakshay177@gmail.com">
             <span class="label">Email</span>
             <span class="contact__value">sharmaakshay177@gmail.com</span>
-          </a>
-          <a class="contact__card" href="tel:+919418072600">
-            <span class="label">Phone</span>
-            <span class="contact__value">+91 94180 72600</span>
           </a>
           <a class="contact__card" href="https://github.com/sharmaakshay177" target="_blank" rel="noopener">
             <span class="label">GitHub</span>
@@ -255,6 +263,7 @@
     </div>
   </footer>
 
+  <script src="js/apps.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
