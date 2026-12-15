@@ -1,0 +1,15 @@
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Images from the old site that the new site no longer uses
+images/cloud.png
+images/computer.png
+images/mountain.png

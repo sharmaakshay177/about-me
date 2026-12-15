@@ -1,67 +1,260 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akshay Sharma · Software Engineer / Scala Developer</title>
+  <meta name="description" content="Akshay Sharma, Software Engineer and Scala Developer with 7 years of experience building scalable, fault-tolerant systems.">
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <head>
-        <meta charset="utf-8">
-        <title>Akshay Sharma</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="shortcut icon" href="images/favicon.ico">
-        <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP&display=swap" rel="stylesheet">
-    </head>
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#about" aria-label="Akshay Sharma, back to top">AS<span>.</span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav aria-label="Sections">
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact" class="nav__cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav__progress" aria-hidden="true"></div>
+  </header>
 
-    <body>
-        <div class="top-container">
-            <img class="cloud-1" src="images/cloud.png" alt="clound-img">
-            <h1 class="name">I'm Akshay.</h1>
-            <h2><p class="short-intro">a <span class="full-underline">full</span> stack engineer.</p></h2>
-            <img class="cloud-2" src="images/cloud.png" alt="clound-img">
-            <img src="images/mountain.png" alt="mountain-img">
-        </div>
-        <div class="middle-container">
+  <main id="main">
 
-          <div class="profile">
-            <img class="profile-picture" src="images/my-pic.png" alt="profile-image">
-            <h2>Hello.</h2>
-            <p class="intro">I am a FullStack developer. My weapons are scala and python.</p>
+    <!-- About -->
+    <section class="hero" id="about">
+      <div class="wrap hero__grid">
+        <div class="hero__text reveal">
+          <p class="eyebrow"><span class="dot"></span> Software Engineer / Scala Developer · Himachal, India</p>
+          <h1>Akshay Sharma<span class="accent">.</span></h1>
+          <p class="hero__lead">I build <em>scalable, fault-tolerant</em> and well-documented systems in Scala, with 7&nbsp;years of experience and a love for functional programming.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">Get in touch</a>
+            <a class="btn btn--ghost" href="#experience">See experience</a>
           </div>
+          <ul class="hero__social" aria-label="Profiles">
+            <li><a href="https://github.com/sharmaakshay177" target="_blank" rel="noopener">GitHub ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/sharmaakshay177/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+            <li><a href="mailto:sharmaakshay177@gmail.com">Email ↗</a></li>
+          </ul>
+        </div>
+        <figure class="hero__photo reveal">
+          <img src="images/my-pic.png" alt="Portrait of Akshay Sharma" width="420" height="420">
+          <figcaption><span class="mono">7 yrs</span> building backend systems</figcaption>
+        </figure>
+      </div>
 
-          <hr>
+      <div class="wrap summary reveal">
+        <p class="label">Summary</p>
+        <p>Software Engineer and part-time open source contributor with 7 years of experience. I've focused on developing scalable, fault-tolerant, and well-documented code. I have been working with functional programming for a while and am still learning a lot. I've a passion for learning and working with new technologies, and I'm dedicated to finding better ways to write clean and efficient code while keeping up with the latest tech stacks. Familiar with FP and OOP paradigms and well aware of Agile working practices.</p>
+      </div>
+    </section>
 
-          <div class="skills">
-            <h2>My Skills.</h2>
-            <div class="skill-row">
-              <img class="skill-icon" src="images/computer.png" alt="skill-icon">
-              <h3>Design & Development</h3>
-              <p>Working Software Engineer with 2 years of experience in developing applications backend with python, scala with CI/CD tools. Also well aware of Agile working methodologies.
-              Learning FrontEnd development to enhance my skills.</p>
+    <!-- Impact -->
+    <section class="section" id="impact">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="label">01 / Impact</p>
+          <h2>Numbers I've moved</h2>
+        </header>
+        <div class="stats">
+          <article class="stat reveal">
+            <p class="stat__value"><span class="from">15 days</span> → 1 day</p>
+            <p class="stat__desc">Property introduction time after designing the new GCF framework at Leonteq.</p>
+          </article>
+          <article class="stat reveal">
+            <p class="stat__value"><span class="from">2+ min</span> → 200–300 ms</p>
+            <p class="stat__desc">Response time of the central gRPC endpoint.</p>
+          </article>
+          <article class="stat reveal">
+            <p class="stat__value">24 months</p>
+            <p class="stat__desc">P1 incident-free after leading the Underlying Management system refactor.</p>
+          </article>
+          <article class="stat reveal">
+            <p class="stat__value"><span class="from">1 min</span> → 5 s</p>
+            <p class="stat__desc">Obligation settlement time after the Python-to-Scala migration at Bank of America.</p>
+          </article>
+          <article class="stat reveal">
+            <p class="stat__value">−30%</p>
+            <p class="stat__desc">P1-level application incidents, through optimised Camel routes, monitoring and auto-restart.</p>
+          </article>
+          <article class="stat reveal">
+            <p class="stat__value">100+</p>
+            <p class="stat__desc">LGTM reviews giving feedback to junior developers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section--alt" id="experience">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="label">02 / Experience</p>
+          <h2>Where I've worked</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="job reveal">
+            <div class="job__meta">
+              <p class="mono">June 2022 — Current</p>
+              <p class="job__place">Remote</p>
             </div>
-            <div class="skill-row">
-              <img class="skill-icon-2" src="images/computer.png" alt="skill-icon-2">
-              <h3>Intrested In</h3>
-              <p>Painting... Learning new things any thing that intreast me .working out, solving sudoku and a huge fan of formula 1</p>
+            <div class="job__body">
+              <h3>Leonteq</h3>
+              <p class="job__role">Software Engineer (Scala Developer)</p>
+              <ul>
+                <li>Designed the new GCF framework, which includes a database storage model and a generic implementation enabling dynamic property introduction. This improved the storage model and reduced property introduction time from 15 days to 1 day.</li>
+                <li>Thanks to the new database model, achieved no or minimal frontend development dependency for property introduction. Property display time dropped from several sprints to 1 day, with out-of-the-box support for filtering.</li>
+                <li>Led the refactoring of the Underlying Management system, achieving a P1 incident-free record for 24 months.</li>
+                <li>Reduced the response time of the central gRPC endpoint from 2+ min to the 200–300 ms range.</li>
+                <li>Oversaw and led the migration of an internal application to a new management system, cutting structured product delivery time by 15 days.</li>
+                <li>Mentored junior developers, providing feedback in over 100 LGTM reviews.</li>
+                <li>Contributed to 3 major internal common libraries used across multiple teams.</li>
+              </ul>
             </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__meta">
+              <p class="mono">June 2019 — June 2022</p>
+              <p class="job__place">Chennai, IN</p>
+            </div>
+            <div class="job__body">
+              <h3>Bank of America</h3>
+              <p class="job__role">Software Engineer</p>
+              <ul>
+                <li>Contributed to an event-sourced, reactive application architecture with senior engineers and architects, able to process ~15K mapped domain events in a few seconds.</li>
+                <li>Developed the feature that let downstream systems get real-time data from the reactive (Akka-based) system.</li>
+                <li>Part of the team that migrated a Python-based service to Scala, reducing obligation settlement time from 1 minute to 5 seconds before market close.</li>
+                <li>Optimised flows with high-performance, lightweight Camel routes, decreasing P1-level application incidents by 30%, along with improved monitoring and auto-restart features.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="label">03 / Skills</p>
+          <h2>What I work with</h2>
+        </header>
+        <div class="skills">
+          <div class="skill skill--wide reveal">
+            <h3>Scala</h3>
+            <ul class="chips">
+              <li>Cats</li><li>Cats-effect</li><li>Doobie</li><li>ZIO</li><li>Fs2</li><li>Akka</li><li>Apache Camel</li><li>Specs2</li><li>ScalaCheck</li><li>ScalaTest</li><li>Cats-effect Testing</li>
+            </ul>
           </div>
-
-          <hr>
-
-          <div class="contact-me">
-            <h2>Get In Touch</h2>
-            <h3>To hire or just to share common ideas.</h3>
-            <p class="contact-message">if you want to hire me or just talk about some common stuff like formula 1. click on the below button then.</p>
-            <a class="btn" href="mailto:sharmaakshay177@gmail.com">CONTACT ME</a>
+          <div class="skill reveal">
+            <h3>Library ecosystem</h3>
+            <ul class="chips"><li>Typelevel</li></ul>
           </div>
-
+          <div class="skill reveal">
+            <h3>Databases</h3>
+            <ul class="chips"><li>PostgreSQL</li><li>Elasticsearch</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Monitoring</h3>
+            <ul class="chips"><li>Grafana</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Build tools</h3>
+            <ul class="chips"><li>sbt</li><li>Gradle</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Version control</h3>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>Bitbucket</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>CI/CD</h3>
+            <ul class="chips"><li>Jenkins</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>OS</h3>
+            <ul class="chips"><li>Linux</li><li>Unix</li><li>Windows</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>Practices</h3>
+            <ul class="chips"><li>Functional programming</li><li>OOP</li><li>Agile</li></ul>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="bottom-container">
-          <div class="bottom-setting-container">
-            <a class="footer-link" href="https://www.linkedin.com/in/akshay-sharma-2114a9144/">LinkedIn</a>
-            <a class="footer-link" href="https://www.github.com/sharmaakshay177">GitHub</a>
-            <p class="footer-message">© 2021 Akshay Sharma.</p>
+    <!-- Education -->
+    <section class="section section--alt" id="education">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="label">04 / Education</p>
+          <h2>Where I studied</h2>
+        </header>
+        <article class="edu reveal">
+          <p class="mono">2015 — 2019</p>
+          <div>
+            <h3>Chandigarh University</h3>
+            <p>Bachelor of Engineering, Computer Science</p>
           </div>
-        </div>
-    </body>
+        </article>
+      </div>
+    </section>
 
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="label">05 / Contact</p>
+          <h2>Let's talk<span class="accent">.</span></h2>
+          <p class="contact__lead">Open to conversations about Scala, functional programming and backend engineering.</p>
+        </header>
+        <div class="contact__grid reveal">
+          <a class="contact__card" href="mailto:sharmaakshay177@gmail.com">
+            <span class="label">Email</span>
+            <span class="contact__value">sharmaakshay177@gmail.com</span>
+          </a>
+          <a class="contact__card" href="tel:+919418072600">
+            <span class="label">Phone</span>
+            <span class="contact__value">+91 94180 72600</span>
+          </a>
+          <a class="contact__card" href="https://github.com/sharmaakshay177" target="_blank" rel="noopener">
+            <span class="label">GitHub</span>
+            <span class="contact__value">sharmaakshay177 ↗</span>
+          </a>
+          <a class="contact__card" href="https://www.linkedin.com/in/sharmaakshay177/" target="_blank" rel="noopener">
+            <span class="label">LinkedIn</span>
+            <span class="contact__value">sharmaakshay177 ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© <span id="year">2026</span> Akshay Sharma · Himachal, India</p>
+      <a href="#about">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
